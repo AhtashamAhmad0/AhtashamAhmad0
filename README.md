@@ -45,7 +45,7 @@
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,dotnet,cs,java,tailwind,bootstrap,mongodb,mysql,mssql,firebase,git,github,vscode,figma,vercel,netlify,rabbitmq" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,dotnet,cs,java,tailwind,bootstrap,mongodb,mysql,mssql,firebase,git,github,vscode,figma,vercel,netlify,docker,rabbitmq" />
 
 </p>
 
