@@ -11,13 +11,13 @@
 
 ## 👨‍💻 About Me
 
-💻 Passionate Full Stack Web Developer with a strong focus on creating modern, responsive, and high-performance web applications.
+💻 Passionate Full Stack Web Developer with a strong focus on creating modern, responsive, and high performance web applications.
 
 🎓 BS Computer Science Graduate
 
 🔥 Currently building real-world web applications using React.js, Next.js, ASP.NET Web API, and SQL Server.
 
-🌱 Continuously learning Backend Development, Cloud Technologies, and System Design.
+🌱 Continuously learning Backend Development (Wso2(EI,MI,APIM)), Cloud Technologies, and System Design.
 
 ⚡ I love solving real-world problems through clean, scalable, and maintainable code.
 
